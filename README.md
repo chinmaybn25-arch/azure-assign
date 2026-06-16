@@ -27,8 +27,8 @@ This repository contains implementations of:
 
 ## Student Details
 
-Name: Anushraj KB
+Name: Chinmay B N 
 
-USN: 1JB24AI005
+USN: 1JB24AI009
 
 Branch: Artificial Intelligence and Machine Learning (AIML)
